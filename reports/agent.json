@@ -1,0 +1,5404 @@
+{
+ "summary": {
+  "model": "qwen3.5:4b",
+  "requests": 40,
+  "passed": 35,
+  "passed_at_first_try": 8,
+  "median_seconds": 11.0,
+  "slowest_seconds": 25.2
+ },
+ "rows": [
+  {
+   "people": 6,
+   "budget": 11,
+   "diet": "no milk",
+   "store": "kaufland",
+   "wish": "something warm",
+   "ok": true,
+   "first_try": false,
+   "tries": 3,
+   "seconds": 28.8,
+   "dish": "Chicken and potato stew with carrots",
+   "total": 8.68,
+   "items": [
+    [
+     "chicken legs",
+     "KPur. Pileći zabatak cca 600 g",
+     2.0,
+     4.9
+    ],
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     1.2,
+     1.19
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.6,
+     0.47
+    ],
+    [
+     "onions",
+     "Luk crveni_OC",
+     0.6,
+     0.47
+    ],
+    [
+     "garlic",
+     "KLC.Češnjak u granulama 100g",
+     1.0,
+     1.65
+    ]
+   ],
+   "steps": [
+    "Cut chicken legs into pieces and brown them in a pot with oil.",
+    "Add chopped carrots, onions, and garlic to the pot.",
+    "Pour in water and add potatoes, then simmer for 45 minutes until tender.",
+    "Season with salt and pepper and serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "tomatoes",
+      "canned tomatoes",
+      "onions",
+      "garlic",
+      "carrots",
+      "courgette",
+      "broccoli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "pork neck",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "rice",
+      "couscous",
+      "potatoes",
+      "bulgur",
+      "buckwheat",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "leek",
+      "tomato puree",
+      "aubergine"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.11,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 6 people. Add 300 g more chicken legs (raise packs), or 140 g of another protein.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 2.13,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "garlic: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 6 people. Add 420 g of another protein.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 8.68,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 8,
+   "diet": "vegetarian",
+   "store": "kaufland",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 17.1,
+   "dish": "Vegetable stew with lentils and potatoes",
+   "total": 2.65,
+   "items": [
+    [
+     "lentils",
+     "KLC.Leća zelena 500 g",
+     1.0,
+     0.99
+    ],
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     1.2,
+     1.19
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.6,
+     0.47
+    ]
+   ],
+   "steps": [
+    "Wash and chop the carrots into small pieces.",
+    "Boil the potatoes in salted water until tender.",
+    "In a large pot, sauté the carrots in oil until soft.",
+    "Add the lentils and enough water to cover them by about 5 cm.",
+    "Bring to a boil, then reduce heat and simmer for 20 minutes until lentils are cooked.",
+    "Stir in the potatoes and cook for another 10 minutes until everything is tender.",
+    "Season with salt and pepper to taste."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne",
+      "fusilli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "cottage cheese",
+      "gouda"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "rice",
+      "couscous",
+      "potatoes",
+      "bulgur",
+      "buckwheat",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "leek",
+      "tomato puree",
+      "aubergine"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable stew with lentils and potatoes",
+     "total": 0.83,
+     "problems": [
+      "lentils: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 6 people. Add 420 g of another protein.",
+      "Not enough starch: enough for 3.0 of 6 people. Add 600 g more potatoes (raise packs), or 180 g of another starch.",
+      "Not enough vegetable: enough for 3.0 of 6 people. Add 300 g more carrots (raise packs), or 300 g of another vegetable.",
+      "The steps use lentils, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after lentils, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable stew with lentils and potatoes",
+     "total": 2.65,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 2,
+   "budget": 6,
+   "diet": "vegan",
+   "store": "plodine",
+   "wish": "no onions please",
+   "ok": false,
+   "first_try": false,
+   "tries": 10,
+   "seconds": 46.2,
+   "dish": "Lentil and pea stew with potatoes",
+   "total": 2.77,
+   "items": [
+    [
+     "lentils",
+     "LECA 400 G CAMPO",
+     1.0,
+     0.69
+    ],
+    [
+     "peas",
+     "GRASAK FRIZO 400 G PLODINE",
+     1.0,
+     0.69
+    ],
+    [
+     "potatoes",
+     "KRUMPIR 1,5 KG GIRO PLODINE",
+     1.0,
+     1.39
+    ]
+   ],
+   "steps": [
+    "Rinse lentils and peas, then cook them in water with salt until tender.",
+    "Add diced potatoes to the pot and continue cooking for another 10 minutes.",
+    "Serve hot."
+   ],
+   "problems": [
+    "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+   ],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "lentils",
+      "beans",
+      "chickpeas",
+      "tofu",
+      "peas",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "tofu"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "penne",
+      "potatoes",
+      "fusilli",
+      "corn tortillas",
+      "polenta"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "corn"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 0.0,
+     "problems": [
+      "lentils: packs must be a whole number, 1 or more.",
+      "peas: packs must be a whole number, 1 or more.",
+      "potatoes: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 2 people. Add 140 g of another protein.",
+      "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable.",
+      "The steps use lentils, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use peas, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after potatoes, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and pea stew with potatoes",
+     "total": 2.77,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 6,
+   "diet": "no fish",
+   "store": "kaufland",
+   "wish": "with potatoes",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 21.4,
+   "dish": "Potato and chicken stew with carrots and onions",
+   "total": 3.82,
+   "items": [
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     0.8,
+     0.79
+    ],
+    [
+     "chicken legs",
+     "KPur. Pileći batak cca 600 g",
+     1.0,
+     2.39
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.4,
+     0.32
+    ],
+    [
+     "onions",
+     "Luk crveni_OC",
+     0.4,
+     0.32
+    ]
+   ],
+   "steps": [
+    "Cut potatoes into chunks, chicken legs into pieces, and carrots into coins.",
+    "Sauté onions in oil until translucent, then add chicken and cook until browned.",
+    "Add potatoes and carrots to the pot, cover with water, and simmer for 20-25 minutes until tender.",
+    "Season with salt and pepper, serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "chicken legs",
+      "carrots",
+      "onions",
+      "garlic",
+      "tomatoes",
+      "canned tomatoes",
+      "tomato paste",
+      "olive oil"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "pork neck",
+      "peas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "rice",
+      "bread",
+      "couscous",
+      "bulgur",
+      "buckwheat"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "tomato puree",
+      "leek",
+      "tomatoes"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Potato and chicken stew with carrots and onions",
+     "total": 1.43,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 4 people. Add 280 g of another protein.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Potato and chicken stew with carrots and onions",
+     "total": 3.82,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 7,
+   "diet": "vegetarian",
+   "store": "plodine",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 29.4,
+   "dish": "Vegetarian pasta with beans and carrots",
+   "total": 1.48,
+   "items": [
+    [
+     "penne",
+     "TJ. PENNE RIGATE 500 G MULINI",
+     1.0,
+     0.58
+    ],
+    [
+     "beans",
+     "GRAH TRESNJEVAC ARGENTINA",
+     0.3,
+     0.45
+    ],
+    [
+     "carrots",
+     "MRKVA RINFUZO",
+     0.5,
+     0.45
+    ]
+   ],
+   "steps": [
+    "Boil penne pasta according to package instructions.",
+    "Cook beans in a separate pot until soft.",
+    "Sauté carrots with oil until tender.",
+    "Combine pasta, beans and carrots in a large pan.",
+    "Season with salt and pepper, serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne",
+      "fusilli"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans-2",
+      "chickpeas-1",
+      "lentils-1",
+      "rice-1",
+      "potatoes-5",
+      "polenta-3",
+      "buckwheat-1",
+      "quinoa-3",
+      "corn tortillas-1",
+      "spaghetti-1",
+      "penne-1",
+      "fusilli-1"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "cottage cheese",
+      "gouda"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "bread",
+      "fusilli",
+      "corn tortillas",
+      "polenta",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans-4",
+      "peas-1",
+      "cottage-cheese-1",
+      "gouda-1",
+      "bread-2",
+      "fusilli-3",
+      "flour tortillas-1"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "peas",
+      "cottage cheese",
+      "gouda",
+      "bread",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetarian pasta with beans and carrots",
+     "total": 0.9,
+     "problems": [
+      "penne: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 5 people. Add 300 g of another starch.",
+      "The steps use penne, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "carrots"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetarian pasta with beans and carrots",
+     "total": 1.48,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no milk",
+   "store": "tommy",
+   "wish": "children should like it",
+   "ok": true,
+   "first_try": false,
+   "tries": 3,
+   "seconds": 31.1,
+   "dish": "Sardine stew with potatoes and carrots",
+   "total": 0.52,
+   "items": [
+    [
+     "sardines",
+     "SRDELA SMRZ. BG OČIŠĆENA",
+     0.1,
+     0.29
+    ],
+    [
+     "potatoes",
+     "KRUMPIR",
+     0.2,
+     0.18
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.1,
+     0.05
+    ]
+   ],
+   "steps": [
+    "Rinse the sardines and put them in a pot with chopped carrots and potatoes.",
+    "Add water, cover and simmer for 20 minutes until the vegetables are tender.",
+    "Season with salt and pepper, serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "tomatoes",
+      "canned tomatoes",
+      "onions",
+      "garlic",
+      "carrots",
+      "courgette",
+      "peppers"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "polenta",
+      "penne",
+      "fusilli",
+      "spaghetti",
+      "gnocchi"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "polenta",
+      "penne",
+      "cabbage",
+      "beetroot"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Pork neck stew with potatoes and carrots",
+     "total": 0.23,
+     "problems": [
+      "pork neck: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+      "The steps use pork, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after pork neck, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Pork neck stew with potatoes and carrots",
+     "total": 3.02,
+     "problems": [
+      "The bill is 3.02 EUR, over the budget of 3 EUR. You pay: pork neck 2.79, potatoes 0.18, carrots 0.05."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "polenta",
+      "penne",
+      "fusilli",
+      "spaghetti",
+      "gnocchi"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Sardine stew with potatoes and carrots",
+     "total": 0.52,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 2,
+   "budget": 5,
+   "diet": "anything",
+   "store": "konzum",
+   "wish": "quick to make",
+   "ok": true,
+   "first_try": false,
+   "tries": 4,
+   "seconds": 25.5,
+   "dish": "Beetroot and Bean Stew with Chicken Legs",
+   "total": 4.31,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     1.0,
+     1.19
+    ],
+    [
+     "beetroot",
+     "CIKLA",
+     0.5,
+     0.24
+    ],
+    [
+     "chicken legs",
+     "PILEĆI ZABATAK 500g",
+     1.0,
+     2.19
+    ],
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.41,
+     0.69
+    ]
+   ],
+   "steps": [
+    "Boil the beans and chicken legs until tender.",
+    "Add chopped beetroot and potatoes to the pot and simmer for another 10 minutes.",
+    "Season with salt and pepper, then serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "tomatoes",
+      "onions",
+      "garlic",
+      "chicken legs",
+      "ground beef",
+      "spaghetti",
+      "peppers",
+      "canned tomatoes"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "ham",
+      "chicken breast",
+      "chickpeas",
+      "lentils",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "potatoes",
+      "polenta",
+      "rice",
+      "gnocchi",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Potato Stew with Peppers",
+     "total": 0.69,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "peppers: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 2 people. Add 140 g of another protein.",
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use peppers, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after peppers, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "ham",
+      "chicken breast",
+      "cabbage",
+      "beetroot"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Beetroot and Bean Stew with Chicken Breast",
+     "total": 1.43,
+     "problems": [
+      "chicken breast: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after chicken breast, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Beetroot and Bean Stew with Chicken Legs",
+     "total": 3.62,
+     "problems": [
+      "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Beetroot and Bean Stew with Chicken Legs",
+     "total": 4.31,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 3,
+   "budget": 6,
+   "diet": "no gluten",
+   "store": "plodine",
+   "wish": "",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 8.8,
+   "dish": "Polenta with beans and mixed vegetables",
+   "total": 2.45,
+   "items": [
+    [
+     "polenta",
+     "PALENTA INSTANT 500 G MULINI PLODINE",
+     1.0,
+     0.89
+    ],
+    [
+     "beans",
+     "GRAH TRESNJEVAC ARGENTINA",
+     0.18,
+     0.27
+    ],
+    [
+     "mixed vegetables",
+     "POVRCE ZA JUHU 500 G",
+     1.0,
+     1.29
+    ]
+   ],
+   "steps": [
+    "Boil beans in water until cooked.",
+    "Add mixed vegetables to the bean soup and cook for another 10 minutes.",
+    "Cook polenta with a little water according to package instructions.",
+    "Serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "lentils",
+      "beans",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "peas",
+      "mixed vegetables"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "cottage cheese",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "gouda"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "corn tortillas",
+      "polenta",
+      "potatoes",
+      "rice",
+      "buckwheat",
+      "quinoa"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Polenta with beans and mixed vegetables",
+     "total": 2.45,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "vegetarian",
+   "store": "tommy",
+   "wish": "with potatoes",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 18.5,
+   "dish": "Vegetable stew with potatoes and lentils",
+   "total": 1.53,
+   "items": [
+    [
+     "potatoes",
+     "KRUMPIR",
+     0.2,
+     0.18
+    ],
+    [
+     "lentils",
+     "LEĆA RFS",
+     0.07,
+     0.16
+    ],
+    [
+     "canned tomatoes",
+     "PELATI RAJČICA 400 g T!",
+     1.0,
+     1.19
+    ]
+   ],
+   "steps": [
+    "Boil potatoes until soft.",
+    "Cook lentils in water with canned tomatoes.",
+    "Add cooked potatoes and lentils to a pot, season with salt and pepper, and simmer for 10 minutes."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "beans",
+      "chickpeas",
+      "lentils",
+      "canned tomatoes",
+      "tomato paste",
+      "cooking cream",
+      "butter",
+      "garlic",
+      "onions"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "gouda",
+      "peas",
+      "hard cheese"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable stew with potatoes and lentils",
+     "total": 0.34,
+     "problems": [
+      "canned tomatoes: packs must be a whole number, 1 or more.",
+      "Not enough vegetable: enough for 0.0 of 1 people. Add 100 g of another vegetable.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable stew with potatoes and lentils",
+     "total": 1.53,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 3,
+   "budget": 6,
+   "diet": "no milk",
+   "store": "plodine",
+   "wish": "a soup",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 14.4,
+   "dish": "Lentil and Vegetable Soup",
+   "total": 2.32,
+   "items": [
+    [
+     "lentils",
+     "LECA 400 G CAMPO",
+     1.0,
+     0.69
+    ],
+    [
+     "potatoes",
+     "KRUMPIR 1,5 KG GIRO PLODINE",
+     1.0,
+     1.39
+    ],
+    [
+     "onions",
+     "LUK ZUTI",
+     0.3,
+     0.24
+    ]
+   ],
+   "steps": [
+    "Wash and peel the potatoes, then chop them into small cubes.",
+    "Finely chop the onions.",
+    "In a large pot, bring water to a boil, add the potatoes and onions, then simmer for about 15 minutes until the vegetables are tender.",
+    "Add the lentils to the pot and continue cooking for another 20-30 minutes until the lentils are soft.",
+    "Season with salt and pepper to taste. Serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "lentils",
+      "beans",
+      "chickpeas",
+      "potatoes",
+      "rice",
+      "onions",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes",
+      "courgette"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "pork neck"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "penne",
+      "fusilli",
+      "corn tortillas",
+      "polenta",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable and Lentil Soup",
+     "total": 0.93,
+     "problems": [
+      "potatoes: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 3 people. Add 180 g of another starch.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "spinach",
+      "mushrooms"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and Vegetable Soup",
+     "total": 2.32,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no milk",
+   "store": "konzum",
+   "wish": "",
+   "ok": true,
+   "first_try": false,
+   "tries": 3,
+   "seconds": 22.0,
+   "dish": "Bean and potato stew with carrots",
+   "total": 2.11,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     0.2,
+     0.24
+    ],
+    [
+     "potatoes",
+     "KRUMPIR KLIPER 1.5 kg",
+     1.0,
+     1.69
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.2,
+     0.18
+    ]
+   ],
+   "steps": [
+    "Wash and chop beans, potatoes and carrots.",
+    "Put everything in a pot with water and salt.",
+    "Bring to a boil and simmer for 25 minutes until vegetables are tender."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "onions",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "spaghetti",
+      "rice",
+      "buckwheat"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "ham",
+      "chicken breast",
+      "hake",
+      "turkey breast",
+      "chickpeas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "bread",
+      "polenta",
+      "rice",
+      "gnocchi",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 0.27,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "potatoes: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+      "Not enough starch: enough for 0.0 of 1 people. Add 60 g of another starch.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "ham",
+      "cabbage",
+      "beetroot"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Bean and potato stew with carrots",
+     "total": 0.42,
+     "problems": [
+      "potatoes: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 1 people. Add 60 g of another starch.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Bean and potato stew with carrots",
+     "total": 2.11,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 7,
+   "diet": "anything",
+   "store": "tommy",
+   "wish": "with rice",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 24.9,
+   "dish": "Rice with chickpeas and carrots",
+   "total": 1.85,
+   "items": [
+    [
+     "rice",
+     "RIŽA DUGO ZRNO 500 g ZLATNO ZRNO",
+     1.0,
+     1.19
+    ],
+    [
+     "chickpeas",
+     "SLANUTAK RFS",
+     0.24,
+     0.48
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.4,
+     0.18
+    ]
+   ],
+   "steps": [
+    "Soak chickpeas overnight, then cook with rice and carrots in water until tender",
+    "Season with salt and pepper to taste"
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "onions",
+      "garlic",
+      "carrots",
+      "cabbage",
+      "sauerkraut",
+      "tomatoes",
+      "tomato puree",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "aubergine",
+      "broccoli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "peas",
+      "pork neck",
+      "sardines"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "potatoes",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "gnocchi"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "tomato puree",
+      "sauerkraut"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice with chickpeas and carrots",
+     "total": 0.66,
+     "problems": [
+      "rice: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 4 people. Add 240 g of another starch.",
+      "The steps use rice, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after rice, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "chickpeas"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice with chickpeas and carrots",
+     "total": 1.85,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 8,
+   "diet": "no gluten",
+   "store": "kaufland",
+   "wish": "",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 22.7,
+   "dish": "Lentil stew with potatoes and carrots",
+   "total": 1.8,
+   "items": [
+    [
+     "lentils",
+     "KLC.Leća smeđa 400 g/260 g",
+     1.0,
+     0.69
+    ],
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     0.8,
+     0.79
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.4,
+     0.32
+    ]
+   ],
+   "steps": [
+    "Wash and chop the carrots into small pieces.",
+    "Boil the potatoes in salted water until they are tender.",
+    "In a large pot, sauté the chopped carrots in oil until they start to soften.",
+    "Add the lentils, potatoes, and enough water to cover everything by about 5 cm.",
+    "Bring to a boil, then reduce heat and simmer for 30-40 minutes until the lentils are soft.",
+    "Season with salt and pepper to taste before serving."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "lentils",
+      "beans",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "fusilli",
+      "macaroni",
+      "couscous",
+      "bread",
+      "flour tortillas",
+      "bulgur",
+      "gnocchi",
+      "onions",
+      "garlic",
+      "carrots",
+      "cabbage",
+      "tomatoes"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "aubergine",
+      "broccoli",
+      "cauliflower",
+      "spinach",
+      "mushrooms",
+      "mixed vegetables",
+      "leek",
+      "beetroot",
+      "eggs"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "pork neck",
+      "peas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "rice",
+      "buckwheat",
+      "corn tortillas",
+      "quinoa"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "tomato puree",
+      "leek",
+      "tomatoes"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil stew with potatoes and carrots",
+     "total": 1.8,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 2,
+   "budget": 3,
+   "diet": "anything",
+   "store": "plodine",
+   "wish": "with rice",
+   "ok": false,
+   "first_try": false,
+   "tries": 3,
+   "seconds": 42.7,
+   "dish": "Rice with beans and carrots",
+   "total": 2.34,
+   "items": [
+    [
+     "rice",
+     "RIZA BIJELA DUGOZRNO 950 G OHO!",
+     1.0,
+     1.09
+    ],
+    [
+     "beans",
+     "GRAH SMEDJI 400 G CAMPO KUHANI STERILIZIRANI",
+     1.0,
+     0.46
+    ],
+    [
+     "carrots",
+     "MRKVA JULIENNE 200G",
+     1.0,
+     0.79
+    ]
+   ],
+   "steps": [
+    "Boil rice according to package instructions.",
+    "Cook beans in a separate pot until soft.",
+    "Sauté carrots with onions and garlic, then add cooked beans.",
+    "Combine rice, beans and carrots, season with salt and pepper."
+   ],
+   "problems": [
+    "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+    "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it."
+   ],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "lentils",
+      "beans",
+      "chickpeas",
+      "tofu",
+      "peas",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "onions",
+      "garlic",
+      "carrots",
+      "cabbage",
+      "sauerkraut",
+      "tomatoes",
+      "tomato puree",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "aubergine",
+      "broccoli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "cottage cheese",
+      "gouda",
+      "ham",
+      "pork neck",
+      "chickpeas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "penne",
+      "potatoes",
+      "fusilli",
+      "corn tortillas",
+      "polenta"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "corn"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice with beans and carrots",
+     "total": 0.0,
+     "problems": [
+      "rice: packs must be a whole number, 1 or more.",
+      "beans: packs must be a whole number, 1 or more.",
+      "carrots: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 2 people. Add 140 g of another protein.",
+      "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable.",
+      "The steps use beans, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use rice, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use carrots, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after beans, but you do not buy any. Change the name or buy it.",
+      "The dish is called after rice, but you do not buy any. Change the name or buy it.",
+      "The dish is called after carrots, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice with beans and carrots",
+     "total": 1.55,
+     "problems": [
+      "carrots: packs must be a whole number, 1 or more.",
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use carrots, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after carrots, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice with beans and carrots",
+     "total": 2.34,
+     "problems": [
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "talked"
+    },
+    {
+     "did": "talked"
+    },
+    {
+     "did": "talked"
+    },
+    {
+     "did": "talked"
+    }
+   ]
+  },
+  {
+   "people": 2,
+   "budget": 5,
+   "diet": "vegan",
+   "store": "kaufland",
+   "wish": "quick to make",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 16.9,
+   "dish": "Lentil and chickpea stew with potatoes and carrots",
+   "total": 1.88,
+   "items": [
+    [
+     "lentils",
+     "KLC.Leća smeđa 400 g/260 g",
+     1.0,
+     0.69
+    ],
+    [
+     "chickpeas",
+     "KLC. Slanutak 425ml/265g",
+     1.0,
+     0.63
+    ],
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     0.4,
+     0.4
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.2,
+     0.16
+    ]
+   ],
+   "steps": [
+    "Rinse lentils and chickpeas.",
+    "Cook lentils and chickpeas in water with salt for 30 minutes.",
+    "Add diced potatoes and carrots, cook for another 15 minutes until tender.",
+    "Serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "lentils",
+      "beans",
+      "chickpeas",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne",
+      "fusilli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "rice",
+      "bread",
+      "couscous",
+      "bulgur",
+      "buckwheat"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "leek",
+      "aubergine",
+      "courgette"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and chickpea stew with potatoes",
+     "total": 1.72,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 2 people. Add 200 g of another vegetable."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "onions",
+      "garlic",
+      "carrots",
+      "cabbage",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "aubergine",
+      "broccoli",
+      "cauliflower",
+      "spinach"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and chickpea stew with potatoes and carrots",
+     "total": 1.88,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 9,
+   "diet": "no fish",
+   "store": "kaufland",
+   "wish": "",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 23.0,
+   "dish": "Pork and bean stew with potatoes",
+   "total": 4.82,
+   "items": [
+    [
+     "pork neck",
+     "Svinjska lopatica bez kosti s kožom",
+     0.42,
+     1.17
+    ],
+    [
+     "beans",
+     "Grah šareni Pinto_OC",
+     1.0,
+     1.99
+    ],
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     1.2,
+     1.19
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.6,
+     0.47
+    ]
+   ],
+   "steps": [
+    "Cut the pork neck into chunks and brown it in a large pot with oil.",
+    "Add the beans, potatoes, carrots, water, salt and pepper to the pot.",
+    "Bring to a boil, then reduce heat and simmer for about 45 minutes until the meat is tender and the beans are cooked.",
+    "Stir occasionally and serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "onions",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "broccoli",
+      "spaghetti",
+      "rice"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "pork neck",
+      "cottage cheese"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "rice",
+      "couscous",
+      "potatoes",
+      "bulgur",
+      "buckwheat",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "leek",
+      "tomato puree",
+      "aubergine"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "pork neck",
+      "cottage cheese",
+      "bulgur",
+      "buckwheat"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "cabbage",
+      "leek",
+      "tomato puree",
+      "aubergine"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Pork and bean stew with potatoes",
+     "total": 4.35,
+     "problems": [
+      "Not enough vegetable: enough for 0.0 of 6 people. Add 600 g of another vegetable."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Pork and bean stew with potatoes",
+     "total": 4.82,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 7,
+   "diet": "anything",
+   "store": "tommy",
+   "wish": "children should like it",
+   "ok": true,
+   "first_try": false,
+   "tries": 3,
+   "seconds": 17.4,
+   "dish": "Chicken and Potato Stew with Carrots",
+   "total": 4.09,
+   "items": [
+    [
+     "chicken legs",
+     "PILEĆI BATAK/ZABA. LEĐA /kg",
+     0.8,
+     2.79
+    ],
+    [
+     "potatoes",
+     "KRUMPIR",
+     1.2,
+     1.07
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.5,
+     0.23
+    ]
+   ],
+   "steps": [
+    "Cut chicken legs into pieces and carrots into chunks.",
+    "In a large pot, sauté the carrots until soft.",
+    "Add chicken pieces and cook until browned on all sides.",
+    "Pour in enough water to cover the ingredients by about 2-3 cm.",
+    "Bring to a boil, then reduce heat and simmer for 40 minutes until chicken is tender and potatoes are cooked.",
+    "Season with salt and pepper to taste. Serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "potatoes",
+      "carrots",
+      "onions",
+      "garlic",
+      "tomatoes",
+      "canned tomatoes",
+      "mixed vegetables",
+      "peppers",
+      "courgette"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Potato Stew with Carrots and Onions",
+     "total": 4.09,
+     "problems": [
+      "onions: packs must be a whole number, 1 or more.",
+      "You buy potatoes but no step uses it. Leave it out or cook it.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after onions, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Potato Stew with Carrots",
+     "total": 4.09,
+     "problems": [
+      "You buy potatoes but no step uses it. Leave it out or cook it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Potato Stew with Carrots",
+     "total": 4.09,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 7,
+   "diet": "vegetarian",
+   "store": "plodine",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 10.9,
+   "dish": "Vegetable and bean stew with penne pasta",
+   "total": 1.45,
+   "items": [
+    [
+     "beans",
+     "GRAH SMEDJI 400 G CAMPO KUHANI STERILIZIRANI",
+     1.0,
+     0.46
+    ],
+    [
+     "penne",
+     "TJ. PENNE RIGATE 500 G MULINI",
+     1.0,
+     0.58
+    ],
+    [
+     "cabbage",
+     "KUPUS ZELENI",
+     0.6,
+     0.41
+    ]
+   ],
+   "steps": [
+    "Boil the beans in water until they are soft.",
+    "Cook the penne pasta according to package instructions.",
+    "Sauté the cabbage in oil until it is tender.",
+    "Add the cooked beans and pasta to the pan with the cabbage.",
+    "Season with salt and pepper and serve."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne",
+      "fusilli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "cottage cheese",
+      "eggs"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "bread",
+      "fusilli",
+      "corn tortillas",
+      "polenta",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "cucumber"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable and bean stew with penne pasta",
+     "total": 1.45,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 4,
+   "diet": "no milk",
+   "store": "konzum",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 10.7,
+   "dish": "Beans stew with potatoes and tomatoes",
+   "total": 2.71,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     0.24,
+     0.29
+    ],
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.81,
+     1.37
+    ],
+    [
+     "tomatoes",
+     "RAJČICA SJECKANA GARDEN GOOD 400 g",
+     1.0,
+     1.05
+    ]
+   ],
+   "steps": [
+    "Boil potatoes in salted water until tender.",
+    "Add beans and diced tomatoes to the pot.",
+    "Simmer for 20 minutes, stirring occasionally.",
+    "Season with pepper and serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "rice",
+      "potatoes",
+      "tomatoes",
+      "canned tomatoes",
+      "courgette",
+      "peppers",
+      "onions",
+      "garlic"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "potatoes",
+      "flour tortillas",
+      "penne"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Beans stew with potatoes and tomatoes",
+     "total": 2.71,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 7,
+   "diet": "no eggs",
+   "store": "konzum",
+   "wish": "quick to make",
+   "ok": true,
+   "first_try": false,
+   "tries": 6,
+   "seconds": 40.3,
+   "dish": "Beans and potato stew with tomatoes",
+   "total": 3.43,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     0.24,
+     0.29
+    ],
+    [
+     "potatoes",
+     "KRUMPIR KLIPER 1.5 kg",
+     1.0,
+     1.69
+    ],
+    [
+     "tomatoes",
+     "RAJČICA SJECKANA GARDEN GOOD 400 g",
+     1.0,
+     1.05
+    ],
+    [
+     "onions",
+     "LUK CRVENI",
+     0.5,
+     0.4
+    ]
+   ],
+   "steps": [
+    "Cut beans into pieces and brown them in a pan with oil.",
+    "Add chopped onions to the pan and sauté until soft.",
+    "Add diced tomatoes, then pour in enough water to cover the ingredients.",
+    "Bring to a boil, reduce heat, cover, and simmer for 20-25 minutes until beans are tender.",
+    "Stir in potatoes and cook for another 10-15 minutes until everything is cooked through."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "tomatoes",
+      "canned tomatoes",
+      "onions",
+      "garlic",
+      "carrots",
+      "courgette",
+      "peppers"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "cottage cheese"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "potatoes",
+      "flour tortillas",
+      "penne"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with tomatoes",
+     "total": 0.0,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "potatoes: packs must be a whole number, 1 or more.",
+      "tomatoes: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 4 people. Add 280 g of another protein.",
+      "Not enough starch: enough for 0.0 of 4 people. Add 240 g of another starch.",
+      "Not enough vegetable: enough for 0.0 of 4 people. Add 400 g of another vegetable.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use carrots, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after tomatoes, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with tomatoes",
+     "total": 4.93,
+     "problems": [
+      "Not enough protein: enough for 3.3 of 4 people. Add 100 g more chicken legs (raise packs), or 47 g of another protein.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use carrots, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with tomatoes",
+     "total": 7.97,
+     "problems": [
+      "garlic: packs must be a whole number, 1 or more.",
+      "The bill is 7.97 EUR, over the budget of 7 EUR. You pay: chicken legs 4.38, potatoes 1.69, tomatoes 1.05, carrots 0.45, onions 0.40.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with tomatoes",
+     "total": 9.26,
+     "problems": [
+      "The bill is 9.26 EUR, over the budget of 7 EUR. You pay: chicken legs 4.38, potatoes 1.69, garlic 1.29, tomatoes 1.05, carrots 0.45, onions 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "cottage cheese"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with tomatoes",
+     "total": 7.52,
+     "problems": [
+      "The bill is 7.52 EUR, over the budget of 7 EUR. You pay: chicken legs 4.38, potatoes 1.69, tomatoes 1.05, onions 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "cottage cheese"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Beans and potato stew with tomatoes",
+     "total": 3.43,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 8,
+   "diet": "no gluten",
+   "store": "plodine",
+   "wish": "with potatoes",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 18.2,
+   "dish": "Potato and bean stew with onions",
+   "total": 2.32,
+   "items": [
+    [
+     "potatoes",
+     "KRUMPIR 1,5 KG GIRO PLODINE",
+     1.0,
+     1.39
+    ],
+    [
+     "beans",
+     "GRAH SMEDJI 400 G CAMPO KUHANI STERILIZIRANI",
+     1.0,
+     0.46
+    ],
+    [
+     "onions",
+     "LUK ZUTI",
+     0.6,
+     0.47
+    ]
+   ],
+   "steps": [
+    "Peel and chop the potatoes into cubes.",
+    "Sauté chopped onions in a pot until translucent.",
+    "Add beans, potatoes, and water to the pot.",
+    "Simmer for 30 minutes until potatoes and beans are tender.",
+    "Season with salt and pepper to taste."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "chicken legs",
+      "tomatoes",
+      "onions",
+      "garlic",
+      "olive oil"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "cottage cheese",
+      "eggs"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "corn tortillas",
+      "polenta",
+      "rice",
+      "buckwheat",
+      "potatoes",
+      "quinoa"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "cucumber"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Potato and bean stew with onions",
+     "total": 0.93,
+     "problems": [
+      "potatoes: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 6 people. Add 360 g of another starch.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Potato and bean stew with onions",
+     "total": 2.32,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 2,
+   "budget": 3,
+   "diet": "no fish",
+   "store": "konzum",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": false,
+   "tries": 3,
+   "seconds": 26.5,
+   "dish": "Ham and potato stew with carrots",
+   "total": 1.46,
+   "items": [
+    [
+     "ham",
+     "ŠUNKA ZA PIZZU FAVORIT",
+     0.15,
+     0.6
+    ],
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.4,
+     0.68
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.2,
+     0.18
+    ]
+   ],
+   "steps": [
+    "Cut ham into pieces and brown them in a pan with oil.",
+    "Add chopped carrots to the pan and cook for 5 minutes.",
+    "Add potatoes, cover with water and bring to a boil.",
+    "Simmer for 20-25 minutes until everything is tender."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "rice",
+      "potatoes",
+      "tomatoes",
+      "canned tomatoes",
+      "courgette",
+      "broccoli",
+      "carrots",
+      "peppers"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "ham",
+      "chicken breast",
+      "chickpeas",
+      "lentils",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "potatoes",
+      "polenta",
+      "rice",
+      "gnocchi",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 0.18,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "potatoes: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 2 people. Add 140 g of another protein.",
+      "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.06,
+     "problems": [
+      "The bill is 4.06 EUR, over the budget of 3 EUR. You pay: chicken legs 2.19, potatoes 1.69, carrots 0.18."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "ham",
+      "chicken breast",
+      "chickpeas",
+      "lentils",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "potatoes",
+      "polenta",
+      "rice",
+      "gnocchi",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Ham and potato stew with carrots",
+     "total": 1.46,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no gluten",
+   "store": "plodine",
+   "wish": "quick to make",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 25.4,
+   "dish": "Gluten-free lentil stew with potatoes and carrots",
+   "total": 1.1,
+   "items": [
+    [
+     "lentils",
+     "LECA 400 G CAMPO",
+     1.0,
+     0.69
+    ],
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.2,
+     0.32
+    ],
+    [
+     "carrots",
+     "MRKVA RINFUZO",
+     0.1,
+     0.09
+    ]
+   ],
+   "steps": [
+    "Wash and chop the lentils, potatoes, and carrots.",
+    "Boil water with salt and add the potatoes and carrots, cook for 15 minutes.",
+    "Add the lentils and cook until tender, about 20 minutes more.",
+    "Season with pepper and serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines",
+      "tuna in can"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "eggs",
+      "feta",
+      "mozzarella",
+      "cottage cheese",
+      "gouda",
+      "hard cheese",
+      "lentils",
+      "beans",
+      "chickpeas",
+      "tofu",
+      "peas",
+      "rice"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "gouda",
+      "ham",
+      "pork neck",
+      "chicken legs",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "corn tortillas",
+      "polenta",
+      "rice",
+      "buckwheat",
+      "quinoa"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Gluten-free lentil stew with potatoes and carrots",
+     "total": 0.41,
+     "problems": [
+      "lentils: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+      "The steps use lentils, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Gluten-free lentil stew with potatoes and carrots",
+     "total": 1.1,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 1,
+   "budget": 5,
+   "diet": "vegetarian",
+   "store": "tommy",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 20.6,
+   "dish": "Lentil and tomato stew with polenta",
+   "total": 2.14,
+   "items": [
+    [
+     "lentils",
+     "LEĆA RFS",
+     0.07,
+     0.16
+    ],
+    [
+     "tomatoes",
+     "RAJČICA SITNO SJEC. 400 g COOP",
+     1.0,
+     1.19
+    ],
+    [
+     "polenta",
+     "PALENTA 500 g T!",
+     1.0,
+     0.79
+    ]
+   ],
+   "steps": [
+    "Cook lentils in water until soft.",
+    "Add chopped tomatoes and cook for another 10 minutes.",
+    "Serve with polenta."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "tomatoes",
+      "canned tomatoes",
+      "tomato paste",
+      "cooking cream",
+      "butter",
+      "lentils",
+      "beans",
+      "chickpeas",
+      "rice",
+      "potatoes",
+      "polenta",
+      "corn tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "gouda",
+      "peas",
+      "hard cheese"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "polenta",
+      "penne",
+      "fusilli",
+      "spaghetti",
+      "gnocchi"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and tomato stew with polenta",
+     "total": 0.16,
+     "problems": [
+      "tomatoes: packs must be a whole number, 1 or more.",
+      "polenta: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 1 people. Add 60 g of another starch.",
+      "Not enough vegetable: enough for 0.0 of 1 people. Add 100 g of another vegetable.",
+      "The steps use polenta, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after polenta, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and tomato stew with polenta",
+     "total": 2.14,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 5,
+   "diet": "no fish",
+   "store": "kaufland",
+   "wish": "children should like it",
+   "ok": false,
+   "first_try": false,
+   "tries": 10,
+   "seconds": 44.3,
+   "dish": "Chicken and potato stew with carrots",
+   "total": 4.63,
+   "items": [
+    [
+     "chicken legs",
+     "KPur. Pileći zabatak cca 600 g",
+     1.0,
+     2.45
+    ],
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     1.0,
+     0.99
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.5,
+     0.4
+    ],
+    [
+     "onions",
+     "Luk crveni_OC",
+     1.0,
+     0.79
+    ]
+   ],
+   "steps": [
+    "Cut chicken legs into pieces and brown them in a pot with oil.",
+    "Add chopped carrots, onions, and potatoes to the pot.",
+    "Pour in water or stock, bring to a boil, then simmer for about 40 minutes until the chicken is tender.",
+    "Season with salt and pepper, serve hot."
+   ],
+   "problems": [
+    "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+   ],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "onions",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "broccoli",
+      "spaghetti",
+      "penne"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "pork neck",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "rice",
+      "potatoes",
+      "bread",
+      "couscous",
+      "bulgur",
+      "buckwheat"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "tomato puree",
+      "mixed vegetables",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 1.39,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 5 people. Add 350 g of another protein.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 3.84,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein.",
+      "The steps use onions, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with carrots",
+     "total": 4.63,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 3,
+   "diet": "vegan",
+   "store": "plodine",
+   "wish": "with rice",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 19.9,
+   "dish": "Vegan Lentil and Rice Stew with Tomatoes",
+   "total": 2.68,
+   "items": [
+    [
+     "lentils",
+     "LECA 400 G CAMPO",
+     1.0,
+     0.69
+    ],
+    [
+     "rice",
+     "RIZA BIJELA DUGOZRNO 950 G OHO!",
+     1.0,
+     1.09
+    ],
+    [
+     "canned tomatoes",
+     "RAJCICA PELAT 400 G FIAMMA VESUVIANA",
+     1.0,
+     0.9
+    ]
+   ],
+   "steps": [
+    "Rinse lentils and cook them in water until soft.",
+    "Add canned tomatoes, a little water, and simmer for 20 minutes until lentils are tender.",
+    "Serve hot with rice on the side."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "beans",
+      "chickpeas",
+      "lentils",
+      "tomatoes",
+      "canned tomatoes",
+      "tomato paste",
+      "cooking cream",
+      "curry powder"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegan Lentil and Rice Stew with Tomatoes",
+     "total": 3.97,
+     "problems": [
+      "The bill is 3.97 EUR, over the budget of 3 EUR. You pay: tomato paste 1.29, rice 1.09, canned tomatoes 0.90, lentils 0.69."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "tofu"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "rice-1",
+      "beans-4",
+      "cabbage-1",
+      "onions-1"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "cabbage",
+      "onions"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegan Lentil and Rice Stew with Tomatoes",
+     "total": 2.68,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 1,
+   "budget": 4,
+   "diet": "no fish",
+   "store": "konzum",
+   "wish": "with potatoes",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 25.0,
+   "dish": "Chicken and potato stew with onions",
+   "total": 2.78,
+   "items": [
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.3,
+     0.51
+    ],
+    [
+     "chicken legs",
+     "PILEĆI BATAK 500G PP",
+     1.0,
+     2.19
+    ],
+    [
+     "onions",
+     "LUK CRVENI",
+     0.1,
+     0.08
+    ]
+   ],
+   "steps": [
+    "Cut potatoes into cubes and onions into rings.",
+    "Cut chicken legs into pieces.",
+    "Sauté onions in oil until golden, add chicken and cook until browned.",
+    "Add potatoes to the pan, cover with water and bring to a boil.",
+    "Simmer for 20-25 minutes until potatoes are tender.",
+    "Season with salt and pepper before serving."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "lentils",
+      "beans",
+      "chickpeas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "ham",
+      "chicken breast",
+      "hard cheese",
+      "turkey breast",
+      "chickpeas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "bread",
+      "polenta",
+      "rice",
+      "gnocchi",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with onions",
+     "total": 0.59,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "onions",
+      "garlic",
+      "carrots",
+      "canned tomatoes",
+      "tomato paste"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and potato stew with onions",
+     "total": 2.78,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 8,
+   "diet": "vegan",
+   "store": "tommy",
+   "wish": "children should like it",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 22.4,
+   "dish": "Chickpea and Lentil Stew with Potatoes",
+   "total": 3.33,
+   "items": [
+    [
+     "chickpeas",
+     "SLANUTAK 800 g LIM. T!",
+     1.0,
+     1.35
+    ],
+    [
+     "lentils",
+     "LEĆA RFS",
+     0.3,
+     0.69
+    ],
+    [
+     "potatoes",
+     "KRUMPIR",
+     1.0,
+     0.89
+    ],
+    [
+     "onions",
+     "KAPULA ŽUTA (CRV.LUK)",
+     0.5,
+     0.4
+    ]
+   ],
+   "steps": [
+    "Sauté onions in oil until soft",
+    "Add chickpeas and lentils with water, cook until tender",
+    "Add diced potatoes and simmer until cooked through",
+    "Season with salt and pepper, serve hot"
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chickpeas",
+      "lentils",
+      "beans",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne",
+      "fusilli"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "onions",
+      "garlic",
+      "carrots",
+      "cabbage",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "aubergine",
+      "broccoli",
+      "cauliflower",
+      "spinach"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "potatoes",
+      "rice"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "tomato puree",
+      "sauerkraut"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chickpea and Lentil Stew with Potatoes",
+     "total": 1.98,
+     "problems": [
+      "chickpeas: packs must be a whole number, 1 or more.",
+      "The steps use chickpeas, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chickpea and Lentil Stew with Potatoes",
+     "total": 3.33,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 3,
+   "budget": 6,
+   "diet": "no eggs",
+   "store": "tommy",
+   "wish": "with pasta",
+   "ok": false,
+   "first_try": false,
+   "tries": 4,
+   "seconds": 46.1,
+   "dish": "Penne with lentils and tomatoes",
+   "total": 6.45,
+   "items": [
+    [
+     "penne",
+     "TJ. PENNE RIGATE 400 g T!",
+     1.0,
+     0.59
+    ],
+    [
+     "lentils",
+     "LEĆA 400 g T!",
+     1.0,
+     0.99
+    ],
+    [
+     "canned tomatoes",
+     "PELATI RAJČICA 400 g T!",
+     1.0,
+     1.19
+    ],
+    [
+     "tomato paste",
+     "RAJČICA KONC.200 g T!",
+     1.0,
+     1.39
+    ],
+    [
+     "onions",
+     "KAPULA ŽUTA (CRV.LUK)",
+     0.5,
+     0.4
+    ],
+    [
+     "garlic",
+     "ČEŠNJAK PAK.250 g DUOCCIO",
+     1.0,
+     1.89
+    ]
+   ],
+   "steps": [
+    "Sauté onions and garlic in oil.",
+    "Add lentils, canned tomatoes, and tomato paste, then simmer for 20 minutes.",
+    "Cook penne according to package instructions.",
+    "Combine pasta with the lentil sauce."
+   ],
+   "problems": [
+    "The bill is 6.45 EUR, over the budget of 6 EUR. You pay: garlic 1.89, tomato paste 1.39, canned tomatoes 1.19, lentils 0.99, penne 0.59, onions 0.40."
+   ],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "pasta",
+      "tomatoes",
+      "onions",
+      "garlic",
+      "ground beef",
+      "chicken legs",
+      "lentils",
+      "rice",
+      "potatoes",
+      "courgette",
+      "broccoli",
+      "spinach"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "penne",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "rice"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "penne",
+      "carrots",
+      "canned tomatoes",
+      "tomato paste"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Penne with lentils and tomatoes",
+     "total": 0.16,
+     "problems": [
+      "penne: packs must be a whole number, 1 or more.",
+      "lentils: packs must be a whole number, 1 or more.",
+      "canned tomatoes: packs must be a whole number, 1 or more.",
+      "tomato paste: packs must be a whole number, 1 or more.",
+      "garlic: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 3 people. Add 210 g of another protein.",
+      "Not enough starch: enough for 0.0 of 3 people. Add 180 g of another starch.",
+      "Not enough vegetable: enough for 2.0 of 3 people. Add 100 g more onions (raise packs), or 100 g of another vegetable.",
+      "The steps use lentils, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use penne, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use garlic, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use tomatoes, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after lentils, but you do not buy any. Change the name or buy it.",
+      "The dish is called after penne, but you do not buy any. Change the name or buy it.",
+      "The dish is called after tomatoes, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Penne with lentils and tomatoes",
+     "total": 6.45,
+     "problems": [
+      "The bill is 6.45 EUR, over the budget of 6 EUR. You pay: garlic 1.89, tomato paste 1.39, canned tomatoes 1.19, lentils 0.99, penne 0.59, onions 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "penne",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "rice"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Penne with lentils and tomatoes",
+     "total": 6.45,
+     "problems": [
+      "The bill is 6.45 EUR, over the budget of 6 EUR. You pay: garlic 1.89, tomato paste 1.39, canned tomatoes 1.19, lentils 0.99, penne 0.59, onions 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "penne",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "rice"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Penne with lentils and tomatoes",
+     "total": 6.45,
+     "problems": [
+      "The bill is 6.45 EUR, over the budget of 6 EUR. You pay: garlic 1.89, tomato paste 1.39, canned tomatoes 1.19, lentils 0.99, penne 0.59, onions 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "pork neck",
+      "sardines",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "potatoes",
+      "penne",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 7,
+   "diet": "no gluten",
+   "store": "plodine",
+   "wish": "no onions please",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 15.8,
+   "dish": "Polenta with beans and carrots",
+   "total": 1.79,
+   "items": [
+    [
+     "polenta",
+     "PALENTA INSTANT 500 G MULINI PLODINE",
+     1.0,
+     0.89
+    ],
+    [
+     "beans",
+     "GRAH TRESNJEVAC ARGENTINA",
+     0.3,
+     0.45
+    ],
+    [
+     "carrots",
+     "MRKVA RINFUZO",
+     0.51,
+     0.45
+    ]
+   ],
+   "steps": [
+    "Boil the beans in water until cooked.",
+    "Cut the carrots into small pieces and sauté them in oil.",
+    "Cook the polenta with water and salt according to package instructions.",
+    "Add the cooked beans and carrots to the polenta and mix well.",
+    "Serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines",
+      "tuna in can"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "eggs",
+      "feta",
+      "mozzarella",
+      "cottage cheese",
+      "gouda",
+      "hard cheese",
+      "lentils",
+      "beans",
+      "chickpeas",
+      "tofu",
+      "peas",
+      "rice"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "cottage cheese",
+      "gouda"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "corn tortillas",
+      "polenta",
+      "rice",
+      "buckwheat",
+      "potatoes",
+      "quinoa"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Polenta with beans and carrots",
+     "total": 1.79,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 5,
+   "diet": "vegetarian",
+   "store": "plodine",
+   "wish": "",
+   "ok": true,
+   "first_try": false,
+   "tries": 4,
+   "seconds": 31.0,
+   "dish": "Vegetable Lentil Stew with Cabbage and Onions",
+   "total": 2.15,
+   "items": [
+    [
+     "lentils",
+     "LECA 400 G CAMPO",
+     1.0,
+     0.69
+    ],
+    [
+     "cabbage",
+     "KUPUS ZELENI",
+     0.6,
+     0.41
+    ],
+    [
+     "onions",
+     "LUK ZUTI",
+     0.6,
+     0.47
+    ],
+    [
+     "penne",
+     "TJ. PENNE RIGATE 500 G MULINI",
+     1.0,
+     0.58
+    ]
+   ],
+   "steps": [
+    "Wash and chop the cabbage into small pieces.",
+    "Chop the onions finely.",
+    "In a large pot, sauté the onions until translucent.",
+    "Add the lentils, water, salt, and pepper to the pot.",
+    "Bring to a boil, then reduce heat and simmer for 20-30 minutes until the lentils are tender.",
+    "Stir in the chopped cabbage during the last 10 minutes of cooking.",
+    "Season with salt and pepper to taste before serving.",
+    "Serve with penne pasta on the side."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "lentils",
+      "beans",
+      "chickpeas",
+      "rice",
+      "potatoes",
+      "polenta",
+      "buckwheat",
+      "quinoa",
+      "corn tortillas",
+      "spaghetti",
+      "penne",
+      "fusilli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "cottage cheese",
+      "eggs"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "bread",
+      "fusilli",
+      "corn tortillas",
+      "polenta",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "cucumber"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable Lentil Stew with Cabbage and Onions",
+     "total": 0.88,
+     "problems": [
+      "lentils: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 6 people. Add 420 g of another protein.",
+      "Not enough starch: enough for 0.0 of 6 people. Add 360 g of another starch.",
+      "The steps use lentils, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable Lentil Stew with Cabbage and Onions",
+     "total": 1.57,
+     "problems": [
+      "Not enough starch: enough for 0.0 of 6 people. Add 360 g of another starch."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable Lentil Stew with Cabbage and Onions",
+     "total": 1.57,
+     "problems": [
+      "penne: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 6 people. Add 360 g of another starch.",
+      "The steps use penne, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable Lentil Stew with Cabbage and Onions",
+     "total": 2.15,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 6,
+   "diet": "no milk",
+   "store": "kaufland",
+   "wish": "with rice",
+   "ok": false,
+   "first_try": false,
+   "tries": 7,
+   "seconds": 50.4,
+   "dish": "Chicken and Rice with Carrots",
+   "total": 3.74,
+   "items": [
+    [
+     "chicken legs",
+     "KPur. Pileći batak cca 600 g",
+     1.0,
+     2.39
+    ],
+    [
+     "rice",
+     "KLC.Riža dugo zrno vrećica 4x100 g",
+     1.0,
+     0.95
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.5,
+     0.4
+    ]
+   ],
+   "steps": [
+    "Wash and chop chicken legs into small pieces.",
+    "Cook rice according to package instructions.",
+    "Sauté chopped carrots in oil until soft.",
+    "Add chicken legs to the pan and cook until golden brown.",
+    "Pour cooked rice over the chicken and vegetables, stir well, and simmer for 10 minutes."
+   ],
+   "problems": [
+    "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+   ],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "pork neck",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "rice",
+      "potatoes",
+      "bread",
+      "couscous",
+      "bulgur",
+      "buckwheat"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "tomato puree",
+      "mixed vegetables",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Vegetables",
+     "total": 1.35,
+     "problems": [
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 5 people. Add 350 g of another protein.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "carrots",
+      "beans",
+      "lentils",
+      "peas",
+      "chickpeas"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Carrots",
+     "total": 3.74,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Carrots",
+     "total": 6.13,
+     "problems": [
+      "The bill is 6.13 EUR, over the budget of 6 EUR. You pay: chicken legs 4.78, rice 0.95, carrots 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "pork neck",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Carrots",
+     "total": 3.74,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Carrots",
+     "total": 6.13,
+     "problems": [
+      "The bill is 6.13 EUR, over the budget of 6 EUR. You pay: chicken legs 4.78, rice 0.95, carrots 0.40."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "pork neck",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Carrots",
+     "total": 3.74,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "pork neck",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and Rice with Carrots",
+     "total": 3.74,
+     "problems": [
+      "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "pork neck",
+      "lentils",
+      "peas",
+      "chickpeas",
+      "chicken breast"
+     ]
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 6,
+   "diet": "vegetarian",
+   "store": "tommy",
+   "wish": "with rice",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 21.4,
+   "dish": "Vegetable Rice Stew with Chickpeas",
+   "total": 2.48,
+   "items": [
+    [
+     "rice",
+     "RIŽA DUGO ZRNO 500 g ZLATNO ZRNO",
+     1.0,
+     1.19
+    ],
+    [
+     "chickpeas",
+     "SLANUTAK 400 g T!",
+     1.0,
+     0.95
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.4,
+     0.18
+    ],
+    [
+     "onions",
+     "KAPULA ŽUTA (CRV.LUK)",
+     0.2,
+     0.16
+    ]
+   ],
+   "steps": [
+    "Sauté onions and carrots in oil until soft.",
+    "Add chickpeas, rice, and water to the pot.",
+    "Simmer for 20 minutes until rice is cooked and liquid is absorbed.",
+    "Season with salt and pepper to taste."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "beans",
+      "chickpeas",
+      "lentils",
+      "tomatoes",
+      "canned tomatoes",
+      "tomato paste",
+      "onions",
+      "garlic",
+      "carrots",
+      "courgette",
+      "aubergine"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "chickpeas",
+      "beans",
+      "lentils",
+      "peas",
+      "gouda",
+      "eggs"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "potatoes",
+      "fusilli",
+      "polenta",
+      "spaghetti",
+      "gnocchi"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "cabbage",
+      "onions",
+      "beetroot",
+      "tomato puree",
+      "sauerkraut"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable Rice Stew with Chickpeas",
+     "total": 0.3,
+     "problems": [
+      "rice: packs must be a whole number, 1 or more.",
+      "chickpeas: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 4 people. Add 280 g of another protein.",
+      "Not enough starch: enough for 0.0 of 4 people. Add 240 g of another starch.",
+      "The steps use chickpeas, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use rice, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after chickpeas, but you do not buy any. Change the name or buy it.",
+      "The dish is called after rice, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Vegetable Rice Stew with Chickpeas",
+     "total": 2.48,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 7,
+   "diet": "no milk",
+   "store": "konzum",
+   "wish": "with rice",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 18.6,
+   "dish": "Chicken and bean rice stew",
+   "total": 5.08,
+   "items": [
+    [
+     "rice",
+     "RIŽA K PLUS 500g 4X125g DUGO ZRNO",
+     1.0,
+     1.25
+    ],
+    [
+     "chicken legs",
+     "PILEĆI BATAK 500G PP",
+     1.0,
+     2.19
+    ],
+    [
+     "beans",
+     "GRAH SMEĐI GARDEN GOOD 420/240 g",
+     1.0,
+     0.85
+    ],
+    [
+     "onions",
+     "LUK CRVENI",
+     1.0,
+     0.79
+    ]
+   ],
+   "steps": [
+    "Wash the rice and cook it according to the package instructions.",
+    "Cut the chicken legs into pieces and fry them in a pan with oil until golden brown.",
+    "Add the beans and onions to the pan and sauté for a few minutes.",
+    "Pour the cooked rice into the pan and add water, salt and pepper. Simmer for 20 minutes until everything is tender.",
+    "Serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "chicken breast"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "potatoes",
+      "flour tortillas",
+      "penne"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "rice-5",
+      "chicken-legs-1",
+      "beans-1",
+      "onions-1"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "beans",
+      "onions"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and bean rice stew",
+     "total": 0.79,
+     "problems": [
+      "rice: packs must be a whole number, 1 or more.",
+      "chicken legs: packs must be a whole number, 1 or more.",
+      "beans: packs must be a whole number, 1 or more.",
+      "Not enough protein: enough for 0.0 of 4 people. Add 280 g of another protein.",
+      "Not enough starch: enough for 0.0 of 4 people. Add 240 g of another starch.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use chicken, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use beans, but you do not buy any. Leave it out of the steps or buy it.",
+      "The steps use rice, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after rice, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Chicken and bean rice stew",
+     "total": 5.08,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 4,
+   "diet": "no fish",
+   "store": "konzum",
+   "wish": "",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 12.4,
+   "dish": "Bean stew with potatoes and carrots",
+   "total": 2.02,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     0.24,
+     0.29
+    ],
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.81,
+     1.37
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.41,
+     0.36
+    ]
+   ],
+   "steps": [
+    "Wash and chop the beans, potatoes and carrots.",
+    "Boil the potatoes and carrots in salted water until tender.",
+    "Add the beans to the pot and cook for another 20 minutes.",
+    "Season with salt and pepper and serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "onions",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "broccoli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "cottage cheese"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "potatoes",
+      "flour tortillas",
+      "penne"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Bean stew with potatoes and carrots",
+     "total": 2.02,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 5,
+   "diet": "anything",
+   "store": "plodine",
+   "wish": "with rice",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 25.8,
+   "dish": "Rice and beans stew",
+   "total": 1.96,
+   "items": [
+    [
+     "rice",
+     "RIZA BIJELA DUGOZRNO 950 G OHO!",
+     1.0,
+     1.09
+    ],
+    [
+     "beans",
+     "GRAH SMEDJI 400 G CAMPO KUHANI STERILIZIRANI",
+     1.0,
+     0.46
+    ],
+    [
+     "cabbage",
+     "KUPUS ZELENI",
+     0.6,
+     0.41
+    ]
+   ],
+   "steps": [
+    "Wash the rice and cook it according to the package instructions.",
+    "Add the beans to the cooked rice and simmer for another 20 minutes.",
+    "Cut the cabbage into small pieces and add it to the pot.",
+    "Season with salt and pepper to taste."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "rice",
+      "chicken breast",
+      "chicken legs",
+      "ground beef",
+      "ground mixed meat",
+      "ground turkey",
+      "turkey breast",
+      "pork neck",
+      "ham",
+      "hake",
+      "salmon",
+      "sardines"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "onions",
+      "garlic",
+      "carrots",
+      "cabbage",
+      "sauerkraut",
+      "tomatoes",
+      "tomato puree",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "aubergine",
+      "broccoli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "cottage cheese",
+      "eggs"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "penne",
+      "bread",
+      "fusilli",
+      "corn tortillas",
+      "polenta",
+      "flour tortillas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "onions",
+      "beetroot",
+      "carrots",
+      "sauerkraut",
+      "cucumber"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice and beans stew",
+     "total": 0.87,
+     "problems": [
+      "rice: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 6 people. Add 360 g of another starch.",
+      "The steps use rice, but you do not buy any. Leave it out of the steps or buy it.",
+      "The dish is called after rice, but you do not buy any. Change the name or buy it."
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "rice-1"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Rice and beans stew",
+     "total": 1.96,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 4,
+   "diet": "vegan",
+   "store": "kaufland",
+   "wish": "with potatoes",
+   "ok": true,
+   "first_try": false,
+   "tries": 2,
+   "seconds": 13.6,
+   "dish": "Lentil and potato stew with carrots",
+   "total": 2.0,
+   "items": [
+    [
+     "potatoes",
+     "Krumpir crveni rinfuza",
+     1.0,
+     0.99
+    ],
+    [
+     "lentils",
+     "KLC.Leća smeđa 400 g/260 g",
+     1.0,
+     0.69
+    ],
+    [
+     "carrots",
+     "Mrkva_OC",
+     0.4,
+     0.32
+    ]
+   ],
+   "steps": [
+    "Boil potatoes in salted water until tender.",
+    "Cook lentils in a separate pot with water and salt.",
+    "Sauté chopped carrots in oil, then add cooked lentils and potatoes.",
+    "Simmer everything together for 20 minutes until flavors blend.",
+    "Season with salt and pepper to taste."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "lentils",
+      "beans",
+      "chickpeas",
+      "tofu",
+      "canned tomatoes",
+      "tomato paste",
+      "onions",
+      "garlic",
+      "carrots"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "carrots",
+      "onions",
+      "cabbage",
+      "tomato puree",
+      "leek",
+      "tomatoes"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and potato stew with carrots",
+     "total": 1.5,
+     "problems": [
+      "Not enough starch: enough for 2.5 of 4 people. Add 300 g more potatoes (raise packs), or 90 g of another starch."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and potato stew with carrots",
+     "total": 2.0,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 4,
+   "budget": 6,
+   "diet": "no eggs",
+   "store": "konzum",
+   "wish": "quick to make",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 8.0,
+   "dish": "Bean stew with potatoes and onions",
+   "total": 1.98,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     0.24,
+     0.29
+    ],
+    [
+     "potatoes",
+     "KRUMPIR MLADI",
+     0.81,
+     1.37
+    ],
+    [
+     "onions",
+     "LUK CRVENI",
+     0.41,
+     0.32
+    ]
+   ],
+   "steps": [
+    "Wash and chop the beans, potatoes and onions.",
+    "Cook the beans in a pot with water for 20 minutes.",
+    "Add chopped potatoes and onions to the pot and cook for another 15-20 minutes until tender.",
+    "Season with salt and pepper and serve hot."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "tomatoes",
+      "canned tomatoes",
+      "onions",
+      "garlic",
+      "carrots",
+      "courgette",
+      "peppers"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "peas",
+      "ham",
+      "cottage cheese"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "potatoes",
+      "flour tortillas",
+      "penne"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Bean stew with potatoes and onions",
+     "total": 1.98,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 6,
+   "budget": 6,
+   "diet": "no eggs",
+   "store": "konzum",
+   "wish": "",
+   "ok": true,
+   "first_try": true,
+   "tries": 1,
+   "seconds": 10.4,
+   "dish": "Beans stew with potatoes and onions",
+   "total": 2.59,
+   "items": [
+    [
+     "beans",
+     "GRAH ŠARENI",
+     0.36,
+     0.43
+    ],
+    [
+     "potatoes",
+     "KRUMPIR KLIPER 1.5 kg",
+     1.0,
+     1.69
+    ],
+    [
+     "onions",
+     "LUK CRVENI",
+     0.6,
+     0.47
+    ]
+   ],
+   "steps": [
+    "Wash and chop the beans, potatoes and onions.",
+    "Boil the potatoes in salted water until tender.",
+    "Add the chopped onions to the boiling potatoes and cook for another 5 minutes.",
+    "Drain the beans and add them to the pot with the potatoes and onions.",
+    "Season with salt and pepper and simmer for 10 minutes until everything is cooked through."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "potatoes",
+      "onions",
+      "carrots",
+      "tomatoes",
+      "canned tomatoes",
+      "peppers",
+      "courgette",
+      "broccoli"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "lentils",
+      "cottage cheese",
+      "peas",
+      "ham"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "flour tortillas",
+      "potatoes",
+      "couscous"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "leek"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Beans stew with potatoes and onions",
+     "total": 2.59,
+     "problems": []
+    }
+   ]
+  },
+  {
+   "people": 5,
+   "budget": 6,
+   "diet": "no fish",
+   "store": "konzum",
+   "wish": "a soup",
+   "ok": true,
+   "first_try": false,
+   "tries": 4,
+   "seconds": 19.4,
+   "dish": "Lentil and potato soup with carrots",
+   "total": 4.65,
+   "items": [
+    [
+     "lentils",
+     "LEĆA GARDEN GOOD ZELENA 500g",
+     1.0,
+     1.25
+    ],
+    [
+     "potatoes",
+     "KRUMPIR KLIPER 1.5 kg",
+     1.0,
+     1.69
+    ],
+    [
+     "carrots",
+     "MRKVA",
+     0.2,
+     0.18
+    ],
+    [
+     "onions",
+     "LUK CRVENI",
+     0.3,
+     0.24
+    ],
+    [
+     "garlic",
+     "ČEŠNJAK 250g",
+     1.0,
+     1.29
+    ]
+   ],
+   "steps": [
+    "Wash and chop the potatoes, carrots, onions, and garlic.",
+    "Boil water in a large pot, add the chopped vegetables and lentils.",
+    "Cook until tender and season with salt and pepper."
+   ],
+   "problems": [],
+   "log": [
+    {
+     "did": "looked",
+     "foods": [
+      "chicken legs",
+      "ground beef",
+      "lentils",
+      "beans",
+      "chickpeas",
+      "tomatoes",
+      "canned tomatoes",
+      "onions",
+      "garlic",
+      "carrots",
+      "courgette",
+      "mixed vegetables"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "protein",
+     "found": [
+      "beans",
+      "chickpeas",
+      "peas",
+      "lentils",
+      "cottage cheese",
+      "ham"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "starch",
+     "found": [
+      "bread",
+      "polenta",
+      "rice",
+      "flour tortillas",
+      "potatoes",
+      "couscous"
+     ]
+    },
+    {
+     "did": "compared",
+     "kind": "vegetable",
+     "found": [
+      "cabbage",
+      "beetroot",
+      "onions",
+      "carrots",
+      "sauerkraut",
+      "tomato puree"
+     ]
+    },
+    {
+     "did": "looked",
+     "foods": [
+      "potatoes",
+      "rice"
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and potato soup with carrots",
+     "total": 1.67,
+     "problems": [
+      "potatoes: packs must be a whole number, 1 or more.",
+      "garlic: packs must be a whole number, 1 or more.",
+      "Not enough starch: enough for 0.0 of 5 people. Add 300 g of another starch.",
+      "The steps use potatoes, but you do not buy any. Leave it out of the steps or buy it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and potato soup with carrots",
+     "total": 3.36,
+     "problems": [
+      "garlic: packs must be a whole number, 1 or more."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and potato soup with carrots",
+     "total": 4.65,
+     "problems": [
+      "You buy garlic but no step uses it. Leave it out or cook it."
+     ]
+    },
+    {
+     "did": "handed in",
+     "dish": "Lentil and potato soup with carrots",
+     "total": 4.65,
+     "problems": []
+    }
+   ]
+  }
+ ]
+}

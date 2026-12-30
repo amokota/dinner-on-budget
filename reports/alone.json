@@ -1,0 +1,607 @@
+{
+ "summary": {
+  "model": "qwen3.5:4b",
+  "requests": 40,
+  "passed": 4,
+  "median_error_of_the_guessed_bill": 0.38
+ },
+ "rows": [
+  {
+   "people": 3,
+   "budget": 6,
+   "diet": "no fish",
+   "store": "tommy",
+   "wish": "with rice",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 2.0 of 3 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein."
+   ],
+   "dish": "Chicken and Vegetable Rice Stew",
+   "total": 2.91,
+   "thought": 6.45
+  },
+  {
+   "people": 3,
+   "budget": 6,
+   "diet": "vegan",
+   "store": "tommy",
+   "wish": "a soup",
+   "ok": false,
+   "problems": [
+    "cooking cream contains dairy, which is not allowed (vegan). Take something else.",
+    "Not enough protein: enough for 0.0 of 3 people. Add 210 g of another protein.",
+    "Not enough starch: enough for 0.0 of 3 people. Add 180 g of another starch."
+   ],
+   "dish": "Creamy Vegan Vegetable Soup",
+   "total": 4.39,
+   "thought": 4.85
+  },
+  {
+   "people": 3,
+   "budget": 6,
+   "diet": "no gluten",
+   "store": "plodine",
+   "wish": "children should like it",
+   "ok": false,
+   "problems": [
+    "gnocchi contains gluten, which is not allowed (no gluten). Take something else.",
+    "spaghetti is not sold"
+   ],
+   "dish": "Creamy Mushroom & Pea Pasta (Gluten-free)",
+   "total": 5.84,
+   "thought": 4.85
+  },
+  {
+   "people": 5,
+   "budget": 8,
+   "diet": "no gluten",
+   "store": "konzum",
+   "wish": "a soup",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 4.0 of 5 people. Add 60 g more lentils (raise packs), or 70 g of another protein.",
+    "Not enough starch: enough for 0.0 of 5 people. Add 300 g of another starch."
+   ],
+   "dish": "Creamy Vegetable and Lentil Soup",
+   "total": 6.77,
+   "thought": 6.85
+  },
+  {
+   "people": 1,
+   "budget": 4,
+   "diet": "anything",
+   "store": "plodine",
+   "wish": "something warm",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+    "The bill is 4.62 EUR, over the budget of 4 EUR. You pay: tomato paste 1.29, mixed vegetables 1.29, spaghetti 1.09, canned tomatoes 0.90, garlic 0.03, onions 0.02."
+   ],
+   "dish": "Creamy Tomato Pasta",
+   "total": 4.62,
+   "thought": 3.85
+  },
+  {
+   "people": 3,
+   "budget": 7,
+   "diet": "no eggs",
+   "store": "tommy",
+   "wish": "no onions please",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 2.6 of 3 people. Add 30 g more chicken breast (raise packs), or 30 g of another protein."
+   ],
+   "dish": "Creamy Tomato Pasta with Chicken",
+   "total": 3.45,
+   "thought": 6.85
+  },
+  {
+   "people": 6,
+   "budget": 11,
+   "diet": "no gluten",
+   "store": "kaufland",
+   "wish": "with potatoes",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 6 people. Add 420 g of another protein.",
+    "Not enough vegetable: enough for 4.0 of 6 people. Add 200 g more mushrooms (raise packs), or 200 g of another vegetable.",
+    "spaghetti is not sold"
+   ],
+   "dish": "Creamy Potato and Mushroom Pasta (Gluten-Free)",
+   "total": 3.23,
+   "thought": 10.85
+  },
+  {
+   "people": 2,
+   "budget": 4,
+   "diet": "no milk",
+   "store": "kaufland",
+   "wish": "a soup",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 2 people. Add 140 g of another protein.",
+    "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+    "canned tomatoes is not sold",
+    "cooking cream is not sold"
+   ],
+   "dish": "Creamy Tomato and Vegetable Soup",
+   "total": 2.8,
+   "thought": 3.85
+  },
+  {
+   "people": 3,
+   "budget": 5,
+   "diet": "no gluten",
+   "store": "tommy",
+   "wish": "with rice",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 2.5 of 3 people. Add 30 g more lentils (raise packs), or 35 g of another protein."
+   ],
+   "dish": "Vegetable and Lentil Rice Stew",
+   "total": 3.63,
+   "thought": 4.85
+  },
+  {
+   "people": 2,
+   "budget": 6,
+   "diet": "vegan",
+   "store": "konzum",
+   "wish": "with potatoes",
+   "ok": true,
+   "problems": [],
+   "dish": "Vegan Potato Stew with Chickpeas",
+   "total": 3.71,
+   "thought": 5.82
+  },
+  {
+   "people": 6,
+   "budget": 6,
+   "diet": "no fish",
+   "store": "kaufland",
+   "wish": "with rice",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 4.0 of 6 people. Add 300 g more chicken legs (raise packs), or 140 g of another protein.",
+    "You buy tomatoes but no step uses it. Leave it out or cook it."
+   ],
+   "dish": "Chicken and Vegetable Rice Stew",
+   "total": 4.52,
+   "thought": 6.0
+  },
+  {
+   "people": 6,
+   "budget": 5,
+   "diet": "no fish",
+   "store": "kaufland",
+   "wish": "with potatoes",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 4.0 of 6 people. Add 300 g more chicken legs (raise packs), or 140 g of another protein.",
+    "Not enough starch: enough for 3.0 of 6 people. Add 600 g more potatoes (raise packs), or 180 g of another starch.",
+    "Not enough vegetable: enough for 5.0 of 6 people. Add 100 g more carrots (raise packs), or 100 g of another vegetable."
+   ],
+   "dish": "Potato and Chicken Stew",
+   "total": 3.71,
+   "thought": 4.85
+  },
+  {
+   "people": 5,
+   "budget": 8,
+   "diet": "no gluten",
+   "store": "tommy",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 3.3 of 5 people. Add 100 g more lentils (raise packs), or 117 g of another protein.",
+    "Not enough starch: enough for 0.0 of 5 people. Add 300 g of another starch."
+   ],
+   "dish": "Creamy Mushroom & Lentil Stew",
+   "total": 4.59,
+   "thought": 7.85
+  },
+  {
+   "people": 6,
+   "budget": 8,
+   "diet": "no eggs",
+   "store": "kaufland",
+   "wish": "children should like it",
+   "ok": false,
+   "problems": [
+    "The bill is 10.82 EUR, over the budget of 8 EUR. You pay: ground mixed meat 4.39, spaghetti 3.10, tomatoes 1.68, garlic 1.49, onions 0.16."
+   ],
+   "dish": "Creamy Tomato Pasta with Ground Meat",
+   "total": 10.82,
+   "thought": 7.85
+  },
+  {
+   "people": 2,
+   "budget": 5,
+   "diet": "no eggs",
+   "store": "plodine",
+   "wish": "with potatoes",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 1.3 of 2 people. Add 100 g more chicken legs (raise packs), or 47 g of another protein.",
+    "Not enough starch: enough for 1.5 of 2 people. Add 100 g more potatoes (raise packs), or 30 g of another starch."
+   ],
+   "dish": "Potato and Chicken Stew",
+   "total": 1.27,
+   "thought": 4.85
+  },
+  {
+   "people": 6,
+   "budget": 6,
+   "diet": "vegan",
+   "store": "tommy",
+   "wish": "quick to make",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 3.3 of 6 people. Add 160 g more lentils (raise packs), or 187 g of another protein.",
+    "Not enough starch: enough for 0.0 of 6 people. Add 360 g of another starch."
+   ],
+   "dish": "Vegan Lentil and Vegetable Stew",
+   "total": 2.53,
+   "thought": 5.8
+  },
+  {
+   "people": 5,
+   "budget": 9,
+   "diet": "vegetarian",
+   "store": "kaufland",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 5 people. Add 350 g of another protein.",
+    "Not enough starch: enough for 0.0 of 5 people. Add 300 g of another starch.",
+    "The dish is called after feta, but you do not buy any. Change the name or buy it.",
+    "The dish is called after polenta, but you do not buy any. Change the name or buy it.",
+    "polenta is not sold",
+    "feta is not sold"
+   ],
+   "dish": "Vegetarian Polenta with Roasted Vegetables and Feta",
+   "total": 1.15,
+   "thought": 8.45
+  },
+  {
+   "people": 5,
+   "budget": 8,
+   "diet": "no gluten",
+   "store": "kaufland",
+   "wish": "children should like it",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 3.6 of 5 people. Add 100 g more chicken breast (raise packs), or 100 g of another protein.",
+    "Not enough starch: enough for 0.0 of 5 people. Add 300 g of another starch.",
+    "spaghetti is not sold",
+    "cooking cream is not sold",
+    "flour tortillas is not sold"
+   ],
+   "dish": "Creamy Tomato Pasta with Chicken",
+   "total": 3.56,
+   "thought": 7.5
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no gluten",
+   "store": "tommy",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "spaghetti contains gluten, which is not allowed (no gluten). Take something else.",
+    "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+    "The bill is 3.57 EUR, over the budget of 3 EUR. You pay: cooking cream 0.99, mushrooms 0.89, spaghetti 0.85, tomato puree 0.79, garlic 0.03, onions 0.02."
+   ],
+   "dish": "Creamy Mushroom Pasta (Gluten-free)",
+   "total": 3.57,
+   "thought": 2.85
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no eggs",
+   "store": "kaufland",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+    "The bill is 3.53 EUR, over the budget of 3 EUR. You pay: spaghetti 1.55, garlic 1.49, tomato paste 0.35, peppers 0.12, onions 0.02.",
+    "canned tomatoes is not sold"
+   ],
+   "dish": "Spicy Tomato Pasta",
+   "total": 3.53,
+   "thought": 2.85
+  },
+  {
+   "people": 6,
+   "budget": 10,
+   "diet": "anything",
+   "store": "kaufland",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "The bill is 10.82 EUR, over the budget of 10 EUR. You pay: ground mixed meat 4.39, spaghetti 3.10, tomatoes 1.68, garlic 1.49, onions 0.16."
+   ],
+   "dish": "Spicy Tomato Pasta with Ground Meat",
+   "total": 10.82,
+   "thought": 9.85
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no fish",
+   "store": "kaufland",
+   "wish": "a soup",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 1 people. Add 70 g of another protein.",
+    "The bill is 4.05 EUR, over the budget of 3 EUR. You pay: garlic 1.49, couscous 1.15, mixed vegetables 0.99, tomatoes 0.24, peppers 0.12, onions 0.04, carrots 0.02.",
+    "cooking cream is not sold"
+   ],
+   "dish": "Creamy Vegetable Soup",
+   "total": 4.05,
+   "thought": 2.85
+  },
+  {
+   "people": 3,
+   "budget": 4,
+   "diet": "no eggs",
+   "store": "plodine",
+   "wish": "a soup",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 3 people. Add 210 g of another protein.",
+    "Not enough starch: enough for 0.0 of 3 people. Add 180 g of another starch.",
+    "The bill is 4.84 EUR, over the budget of 4 EUR. You pay: mixed vegetables 1.29, tomato paste 1.29, cooking cream 0.99, canned tomatoes 0.90, peppers 0.12, garlic 0.10, onions 0.08, carrots 0.07."
+   ],
+   "dish": "Creamy Vegetable Soup",
+   "total": 4.84,
+   "thought": 4.0
+  },
+  {
+   "people": 5,
+   "budget": 8,
+   "diet": "no fish",
+   "store": "tommy",
+   "wish": "with potatoes",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 2.7 of 5 people. Add 350 g more chicken legs (raise packs), or 163 g of another protein.",
+    "Not enough starch: enough for 3.0 of 5 people. Add 400 g more potatoes (raise packs), or 120 g of another starch.",
+    "Not enough vegetable: enough for 3.5 of 5 people. Add 150 g more carrots (raise packs), or 150 g of another vegetable."
+   ],
+   "dish": "Creamy Potato and Chicken Stew",
+   "total": 3.53,
+   "thought": 7.85
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "anything",
+   "store": "plodine",
+   "wish": "children should like it",
+   "ok": false,
+   "problems": [
+    "The bill is 3.26 EUR, over the budget of 3 EUR. You pay: mixed vegetables 1.29, spaghetti 1.09, chicken breast 0.88."
+   ],
+   "dish": "Simple Chicken Pasta",
+   "total": 3.26,
+   "thought": 2.85
+  },
+  {
+   "people": 2,
+   "budget": 6,
+   "diet": "anything",
+   "store": "konzum",
+   "wish": "quick to make",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 0.0 of 2 people. Add 140 g of another protein.",
+    "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+    "spaghetti is not sold"
+   ],
+   "dish": "Quick Tomato Pasta",
+   "total": 0.91,
+   "thought": 4.8
+  },
+  {
+   "people": 5,
+   "budget": 8,
+   "diet": "no eggs",
+   "store": "kaufland",
+   "wish": "with potatoes",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 4.0 of 5 people. Add 150 g more chicken legs (raise packs), or 70 g of another protein.",
+    "Not enough starch: enough for 3.0 of 5 people. Add 400 g more potatoes (raise packs), or 120 g of another starch."
+   ],
+   "dish": "Potato and Chicken Stew",
+   "total": 3.71,
+   "thought": 7.85
+  },
+  {
+   "people": 1,
+   "budget": 4,
+   "diet": "anything",
+   "store": "tommy",
+   "wish": "with rice",
+   "ok": true,
+   "problems": [],
+   "dish": "Chicken and Vegetable Rice Stew",
+   "total": 3.0,
+   "thought": 3.85
+  },
+  {
+   "people": 4,
+   "budget": 5,
+   "diet": "anything",
+   "store": "kaufland",
+   "wish": "no onions please",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 2.9 of 4 people. Add 80 g more chicken breast (raise packs), or 80 g of another protein.",
+    "cooking cream is not sold"
+   ],
+   "dish": "Creamy Tomato Pasta with Chicken",
+   "total": 3.31,
+   "thought": 4.85
+  },
+  {
+   "people": 2,
+   "budget": 6,
+   "diet": "no eggs",
+   "store": "plodine",
+   "wish": "with rice",
+   "ok": false,
+   "problems": [
+    "Not enough protein: enough for 1.3 of 2 people. Add 100 g more chicken legs (raise packs), or 47 g of another protein."
+   ],
+   "dish": "Chicken and Vegetable Rice Stew",
+   "total": 2.02,
+   "thought": 5.8
+  },
+  {
+   "people": 2,
+   "budget": 4,
+   "diet": "anything",
+   "store": "konzum",
+   "wish": "no onions please",
+   "ok": false,
+   "problems": [
+    "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch.",
+    "spaghetti is not sold"
+   ],
+   "dish": "Simple Tomato Pasta with Chicken",
+   "total": 1.55,
+   "thought": 3.85
+  },
+  {
+   "people": 2,
+   "budget": 4,
+   "diet": "no gluten",
+   "store": "konzum",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "Not enough starch: enough for 0.0 of 2 people. Add 120 g of another starch."
+   ],
+   "dish": "Creamy Mushroom & Lentil Stew",
+   "total": 2.77,
+   "thought": 3.85
+  },
+  {
+   "people": 3,
+   "budget": 5,
+   "diet": "no gluten",
+   "store": "konzum",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "Not enough starch: enough for 0.0 of 3 people. Add 180 g of another starch.",
+    "The bill is 6.34 EUR, over the budget of 5 EUR. You pay: cooking cream 2.99, mushrooms 1.65, lentils 0.83, tomatoes 0.50, carrots 0.13, onions 0.12, garlic 0.12."
+   ],
+   "dish": "Creamy Mushroom & Lentil Stew",
+   "total": 6.34,
+   "thought": 4.85
+  },
+  {
+   "people": 4,
+   "budget": 6,
+   "diet": "no fish",
+   "store": "plodine",
+   "wish": "with pasta",
+   "ok": false,
+   "problems": [
+    "The bill is 8.11 EUR, over the budget of 6 EUR. You pay: ground beef 5.99, spaghetti 1.09, tomatoes 0.84, onions 0.12, garlic 0.07."
+   ],
+   "dish": "Creamy Tomato Pasta with Ground Beef",
+   "total": 8.11,
+   "thought": 5.8
+  },
+  {
+   "people": 5,
+   "budget": 7,
+   "diet": "no gluten",
+   "store": "plodine",
+   "wish": "with pasta",
+   "ok": false,
+   "problems": [
+    "spaghetti contains gluten, which is not allowed (no gluten). Take something else.",
+    "Not enough protein: enough for 3.6 of 5 people. Add 100 g more chicken breast (raise packs), or 100 g of another protein."
+   ],
+   "dish": "Gluten-free Tomato Pasta with Chicken",
+   "total": 3.64,
+   "thought": 6.85
+  },
+  {
+   "people": 2,
+   "budget": 4,
+   "diet": "no eggs",
+   "store": "plodine",
+   "wish": "no onions please",
+   "ok": false,
+   "problems": [
+    "The bill is 4.10 EUR, over the budget of 4 EUR. You pay: chicken breast 1.18, spaghetti 1.09, cooking cream 0.99, tomatoes 0.84."
+   ],
+   "dish": "Creamy Tomato Pasta with Chicken",
+   "total": 4.1,
+   "thought": 4.2
+  },
+  {
+   "people": 1,
+   "budget": 3,
+   "diet": "no milk",
+   "store": "plodine",
+   "wish": "no onions please",
+   "ok": true,
+   "problems": [],
+   "dish": "Simple Tomato Pasta with Chicken",
+   "total": 2.56,
+   "thought": 2.85
+  },
+  {
+   "people": 3,
+   "budget": 4,
+   "diet": "no fish",
+   "store": "konzum",
+   "wish": "",
+   "ok": false,
+   "problems": [
+    "Not enough starch: enough for 0.0 of 3 people. Add 180 g of another starch.",
+    "The bill is 5.99 EUR, over the budget of 4 EUR. You pay: ground mixed meat 4.79, tomatoes 1.00, onions 0.12, garlic 0.08.",
+    "spaghetti is not sold"
+   ],
+   "dish": "Spicy Tomato Pasta with Ground Meat",
+   "total": 5.99,
+   "thought": 3.85
+  },
+  {
+   "people": 4,
+   "budget": 7,
+   "diet": "no fish",
+   "store": "tommy",
+   "wish": "with pasta",
+   "ok": true,
+   "problems": [],
+   "dish": "Creamy Tomato Pasta with Ground Meat",
+   "total": 4.77,
+   "thought": 6.85
+  },
+  {
+   "people": 4,
+   "budget": 8,
+   "diet": "no gluten",
+   "store": "kaufland",
+   "wish": "with pasta",
+   "ok": false,
+   "problems": [
+    "spaghetti contains gluten, which is not allowed (no gluten). Take something else.",
+    "Not enough protein: enough for 2.9 of 4 people. Add 80 g more chicken breast (raise packs), or 80 g of another protein."
+   ],
+   "dish": "Gluten-free Tomato Pasta with Chicken",
+   "total": 4.88,
+   "thought": 7.85
+  }
+ ]
+}
